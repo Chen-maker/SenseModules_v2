@@ -1,0 +1,13 @@
+#!/usr/bin/python
+
+import collections
+
+PresetTuple = collections.namedtuple("Preset",
+    ['FREF', 'FMIN', 'FMAX', 'MAINCPVAL', 'MAINREFDIV', 'MAINRFMUL', 'MAINRFDIV', 'MAINRFNPRE', 'DSMBITS', 'FAUX', 'AUXREFDIV', 'AUXRFDIV', 'FSAMPLE', 'RESBITS', 'VREF'])
+
+# 80 GHz Frontend with TPL Mini Radar Backend
+F80GBTPL    = PresetTuple(FREF = 100E6, FMIN = 65E9,    FMAX = 95E9,    MAINCPVAL = 16, MAINREFDIV = 3,   MAINRFMUL = 1, MAINRFDIV = 4,   MAINRFNPRE = 1,   DSMBITS = 24, FAUX = 24.8E9,  AUXREFDIV = 1,    AUXRFDIV = 8,    FSAMPLE = 1E6,  RESBITS = 16,  VREF = 2.5)
+# 144 GHz Frontend with TPL Mini Radar Backend
+F144GBTPL   = PresetTuple(FREF = 100E6, FMIN = 110E9,   FMAX = 170E9,   MAINCPVAL = 8,  MAINREFDIV = 3,   MAINRFMUL = 2, MAINRFDIV = 4,   MAINRFNPRE = 1,   DSMBITS = 24, FAUX = 23.2E9,  AUXREFDIV = 1,    AUXRFDIV = 8,    FSAMPLE = 1E6,  RESBITS = 16,  VREF = 2.5)
+# TPLWB1 Frontend with TPL Mini Radar Backend
+FTPLWB1BTPL = PresetTuple(FREF = 100E6, FMIN = 110E9,   FMAX = 190E9,   MAINCPVAL = 16,  MAINREFDIV = 3,   MAINRFMUL = 2, MAINRFDIV = 2,   MAINRFNPRE = 4,   DSMBITS = 24, FAUX = 51.2E9,  AUXREFDIV = 1,    AUXRFDIV = 8,    FSAMPLE = 1E6,  RESBITS = 16,  VREF = 2.5)
